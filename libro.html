@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <title>Venta de Libros</title>
+</head>
+
+<body>
+    <header>
+        <div class="tequiero">
+            <div class="logo-imagen">
+                <h1>
+                    <a href="index.html" id="genesis-pe">Genesis.com</a>
+
+                </h1>
+            </div>
+            <div class="enla-header">
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <ul class="menu" id="menu">
+                    <button>
+                        <li><a href="login.html">Iniciar sesion <i class="fa-regular fa-user"></i></i></a></li>
+                    </button>
+                    <button>
+                        <li> <a href="sobrenosotros.html">Sobre nosotros <i class="fa-solid fa-heart"></i></a></li>
+                    </button>
+                    <button onclick="showCart()" class="be-2">Ver Carrito <i
+                            class="fa-solid fa-cart-shopping"></i></button>
+
+
+                </ul>
+            </div>
+
+
+        </div>
+        <div class="header-enlaces1">
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Manga y comics </a>
+
+                <form class="form-oculto">
+                    <li class="color-negro">
+
+                        <a href="" class="color-negro">Marvel/DC</a>
+                        <a href="" class="color-negro">Comics clasicos</a>
+                        <a href="" class="color-negro">Licencias</a>
+                        <a href="" class="color-negro">Comic independiente</a>
+                        <a href="" class="color-negro">Comic infantil</a>
+                        <a href="" class="color-negro">Comit efectos AGV</a>
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">No ficcion</a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Mitos y legendas del Peru</a>
+                        <a href="">Historia contemporanea peruana</a>
+                        <a href="">Historia antigua</a>
+                        <a href="">Historia de latinoamerica</a>
+
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Libros infantiles </a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Cuentos clacicos</a>
+                        <a href="">Novelas clasicas</a>
+                        <a href="">Manga y Comics</a>
+                        <a href="">Novelas y series infantiles</a>
+
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Libros juveniles </a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Cuentos clacicos</a>
+                        <a href="">Novelas clasicas</a>
+                        <a href="">Manga y Comics</a>
+                        <a href="">Novelas y series infantiles</a>
+
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Ficcion </a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Cuentos clacicos</a>
+                        <a href="">Novelas clasicas</a>
+                        <a href="">Manga y Comics</a>
+                        <a href="">Novelas y series infantiles</a>
+
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Bienestar y salud </a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Cuentos clacicos</a>
+                        <a href="">Novelas clasicas</a>
+                        <a href="">Manga y Comics</a>
+                        <a href="">Novelas y series infantiles</a>
+
+                    </li>
+                </form>
+            </div>
+            <div class="contenedor">
+
+                <a href="" class="btn-mostrar">Actualidad y empresa </a>
+
+                <form class="form-oculto">
+                    <li>
+
+                        <a href="">Cuentos clacicos</a>
+                        <a href="">Novelas clasicas</a>
+                        <a href="">Manga y Comics</a>
+                        <a href="">Novelas y series infantiles</a>
+
+                    </li>
+                </form>
+            </div>
+        </div>
+
+
+    </header>
+
+
+    <div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+    <div class="modal" id="cartModal">
+        <h2>Mi Carrito</h2>
+        <ul id="cartItems"></ul>
+        <p id="cartTotal" class="cart-total"></p>
+        <button onclick="closeCart()" class="boton-1">Comprar</button>
+    </div>
+
+
+
+
+
+
+
+    <main>
+
+
+        <div class="libro-conteiner">
+
+            <div class="libro-contend-1">
+                <div class="libro-foto-c1">
+                    <img src="/imagenes/PRIM-3.webp" alt="libro-especial" class="libro-info-centro">
+                </div>
+                <div class="libro-info">
+                    <table class="tabla">
+                        <tbody>
+
+                            <tr>
+                                <td><label>Formato</label></td>
+                                <td>Libro fisico</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>GEORGE ORWELL</label></td>
+                                <td>Leigh Bardugo</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Editorial</label></td>
+                                <td>ALMA</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Año:</label></td>
+                                <td>2022</td>
+                            </tr>
+                            <tr>
+                                <td><label>Idioma</label></td>
+                                <td>Español</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Nº Paginas</label></td>
+                                <td>336</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Encuadernación</label></td>
+                                <td>Tapa Blanda</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Dimensiones</label></td>
+                                <td>15x24 cm</td>
+
+                            </tr>
+
+
+                            <tr>
+                                <td><label>ISBN</label></td>
+                                <td>944112844932</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>ISBN13</label></td>
+                                <td>944112844932</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Nº edición</label></td>
+                                <td>1</td>
+
+                            </tr>
+                            <tr>
+                                <td><label>Categorias</label></td>
+                                <td>Fantasia</td>
+
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+            <div class="reseña-contend">
+                <div class="titulo-izq-libro">
+                    <div class="ajuste-lineas">
+
+                    </div>
+
+                    <div class="ajuste-lineas-1">
+                        <div>
+                            <h2><label class="tachado-2">1984</label></h2>
+                        </div>
+                        <div class="sss">
+                            <li class="">
+                                <a href="https:facebook.com">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </a>
+                                <a href="https:youtube.com">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+                                <a href="https:whatsapp.com">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                                <a href="https:instagram.com">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+                        </div>
+
+                    </div>
+                    <div class="ajuste-lineas-2">
+                        <a href="#" class="color-libro-titu" onclick="openBio2(event)">GEORGE ORWELL</a>
+
+                        <div class="overlay2" id="overlay2" onclick="closeModal2()"></div>
+
+                        <div class="modal2" id="modal2">
+                            <div class="modal-2">
+
+                                <div class="foto-sister">
+                                    <h2>BIOGRAFIA DE George Orwell</h2>
+                                    <p> Eric Arthur Blair (Motihari, Raj Británico, 25 de junio de 1903-Londres, 21 de
+                                        enero de 1950), conocido por su seudónimo de George Orwell, fue un novelista,
+                                        periodista, ensayista y crítico británico nacido en la India, autor entre otras
+                                        obras de las novelas distópicas Rebelión en la granja (1945) y 1984
+                                        (1949).[1]​[2]​Su obra lleva la marca de las experiencias autobiográficas
+                                        vividas por el autor en tres etapas de su vida: su posición en contra del
+                                        imperialismo británico que lo llevó al compromiso como representante de las
+                                        fuerzas del orden colonial en Birmania durante su juventud; a favor del
+                                        socialismo democrático, después de haber observado y sufrido las condiciones de
+                                        vida de las clases sociales de los trabajadores de Londres y París; y en contra
+                                        de los totalitarismos nazi y estalinista tras su participación en la guerra
+                                        civil española, en el bando republicano. </p>
+                                    <button onclick="closeModal2()" class="boton-1">Cerrar</button>
+                                </div>
+
+                                <div>
+                                    <img src="imagenes/George_Orwell.jpg" class="foto-bro">
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <script src="script.js"></script>
+
+
+
+
+
+
+
+
+                        <div class="cuadro-ajustado-1">
+                            <p>-20%</p>
+                        </div>
+
+                    </div>
+                    <div class="ajuste-lineas-3">
+                        <p class="tachado-1">S/179.00</p>
+                    </div>
+                    <div class="ajuste-lineas-4">
+                        <p class="tachado-2">S/139.00</p>
+
+                        <div class="aassu">
+                            <input type="number" min="0" max="12">
+
+                            <button onclick="addToCart('1984', 139, 'GEORGE ORWELL', '/imagenes/PRIM-3.webp')"
+                                class="boton-1">
+                                Agregar al carrito
+                            </button>
+
+                        </div>
+
+
+                    </div>
+                    <div class="ajuste-lineas-5">
+                        <li>
+                            <a href=""><i class="fa-solid fa-share-nodes"></i>Compartir</a>
+                        </li>
+                        <li>
+                            <a href=""><i class="fa-regular fa-heart"></i>Agregar a mis favoritos</a>
+                        </li>
+                    </div>
+                </div>
+
+                <div class="seña-1">
+                    <h2 class="izq">Reseña</h2>
+
+                    <p> El periodista británico George Orwell fue ninguneado a partes iguales por sus correligionarios y
+                        por sus adversarios políticos. Alarmado y desencantado por el cariz que tomaba el nuevo orden
+                        surgido tras la Segunda Guerra Mundial, y enfermo de muerte, quiso convertir 1984 en su
+                        testamento literario. Nos hallamos ante la novela más icónica que se ha escrito sobre los
+                        peligros del totalitarismo, la manipulación mediática y la reescritura de la historia. La
+                        tragedia cotidiana de Winston y de Julia es una distopía ejemplar y el cruel retrato de un mundo
+                        nada feliz, una profecía autocumplida que nos hiela la sangre y nos conmueve a partes iguales.
+                    </p>
+                </div>
+
+
+
+                <div class="contenedor-form-1">
+                    <h2 class="izq">Comentarios</h2>
+                    <h3>Escribir un comentario</h3>
+
+
+                    Su nombre
+                    <input type="text" name="" id="" class="cuadros">
+                    Correo electronico
+                    <input type="email" class="cuadros">
+                    Escribir un Comentario
+                    <input type="text" class="cuadros">
+                    <div class="odio-boton">
+                        <input type="button" class="boton-libro-ac" value="Enviar Comentario">
+                    </div>
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="diseño-prim-index">
+
+            <div>
+                <h2> NOVEDADES</h2>
+            </div>
+            <div>
+                <input type="submit" value="Ver Todos" class="boton-primer-index">
+            </div>
+
+
+
+        </div>
+
+        <div class="primer-index-conteiner">
+
+            <div class="ress">
+                <input type="button" class="siguie-libro" value="❮">
+            </div>
+
+            <div class="today-conteiner">
+                <div class="contenedor-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q1.jpg" class="boton-imagen">
+                        <h4 class="bu">Rosa María Cifuentes</h4>
+                        <p>Agenda Astral Zéfiro 2026 Rosa María Cifuentes</p>
+                        <p class="tachado">S99.00</p>
+                        <div class="what-li">
+                            <p id="can-i-get">S/74,93</p>
+                            <div class="cuadro-ajustado">
+                                <p>25%</p>
+                            </div>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q2.png" class="boton-imagen">
+                        <h4 class="bu">Ishida, Syou</h4>
+                        <p>Te Receto un Gato</p>
+                        <p class="tachado">S/69.00</p>
+                        <div class="what-li">
+                            <p id="can-i-get">S/52,43</p>
+                            <div class="cuadro-ajustado">
+                                <p>20%</p>
+                            </div>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q3.png" class="boton-imagen">
+                        <h4 class="bu">Brown, Dan</h4>
+                        <p>El último secreto</p>
+                        <p class="tachado">S/99.00</p>
+                        <div class="what-li">
+                            <p id="can-i-get">S/74,93</p>
+                            <div class="cuadro-ajustado">
+                                <p>25%</p>
+                            </div>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q4.png" class="boton-imagen">
+                        <h4 class="bu">Dostoievski, Fiódor M.</h4>
+                        <p>Noches blancas/ El pequeño héroe</p>
+                        <p class="tachado">S/29.00</p>
+                        <div class="what-li">
+                            <p id="can-i-get">S/22.20</p>
+                            <div class="cuadro-ajustado">
+                                <p>20%</p>
+                            </div>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q5.png" class="boton-imagen">
+                        <h4 class="bu">Huang, Ana</h4>
+                        <p>Twisted Lies</p>
+                        <p class="tachado">S/99.00</p>
+                        <div class="what-li">
+                            <p id="can-i-get">S/75.20</p>
+                            <div class="cuadro-ajustado">
+                                <p>20%</p>
+                            </div>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/q6.png" class="boton-imagen">
+                        <h4 class="bu">Roberts, Lauren</h4>
+                        <p>Powerless</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/109.20</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="ress">
+                <input type="button" class="siguie-libro" value="❱">
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+        <div class="diseño-prim-index">
+
+            <div>
+                <h2> MUNDO DE COMICS Y MANGAS</h2>
+            </div>
+            <div>
+                <input type="submit" value="Ver Todos" class="boton-primer-index">
+            </div>
+
+
+
+        </div>
+
+        <div class="primer-index-conteiner">
+
+            <div class="ress">
+                <input type="button" class="siguie-libro" value="❮">
+            </div>
+
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c1.webp" class="boton-imagen">
+                        <h4 class="bu">TATSUYA ENDO</h4>
+                        <p>Spy X FAMILY 07</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/49.20</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c2.webp" class="boton-imagen">
+                        <h4 class="bu">TETSUYA ENDO</h4>
+                        <p>SPY X FAMILY 09</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/59.20</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c3.webp" class="boton-imagen">
+                        <h4 class="bu">LINIERS</h4>
+                        <p>MACANUDO</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/59.20</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c4.webp" class="boton-imagen">
+                        <h4 class="bu">MAFALDA 2</h4>
+
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/59.20</p>
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c5.webp" class="boton-imagen">
+                        <h4 class="bu">FUJIMONO</h4>
+                        <p>MAS ALLA DEL AMOR</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/49.20</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="today-conteiner">
+                <div class="boton-imagen">
+                    <a href="libro-2.html">
+                        <img src="/imagenes/c6.webp" class="boton-imagen">
+                        <h4 class="bu">KEIGO MAKI</h4>
+                        <p>Shikimori es mas que una cara bonita 1</p>
+
+                        <div class="what-li">
+                            <p id="can-i-get">S/44.00</p>
+
+
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="ress">
+                <input type="button" class="siguie-libro" value="❱">
+            </div>
+
+
+
+
+        </div>
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="row">
+            <div class="primer-footer">
+                <img class="footer-logo" title="Ir a la pagina de inicio" alt="Libreria Genesis"
+                    src="imagenes/logo-lol.png">
+                <div class="contact-info">
+                    <div>Calle Bolognesi 511, Miraflores</div>
+                    <span>13034</span>
+                    <span>Lima</span>
+                    <span>(Perú)</span>
+                </div>
+
+                <ul class="social-networks">
+                    <li class="facebook">
+                        <a title="FACEBOOK" target="_blank" href="https:facebook.com"> <i
+                                class="fa-brands fa-facebook"></i></a>
+                    </li>
+
+                    <li class="twitter">
+                        <a title="TWiTTER" target="_blank" href="https:x.com"> <i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                    <li class="instagram">
+                        <a title="INSTAGRAM" target="_blank" href="https:instagram.com"><i
+                                class="fa-brands fa-instagram"></i></a>
+                    </li>
+                    <li class="youtube">
+                        <a title="YOUTUBE" target="_blank" href="https:youtube.com"> <i
+                                class="fa-brands fa-youtube"></i></a>
+                    </li>
+
+                    <li class="whatsapp">
+                        <a title="WHATSAPP" target="_blank" href="https:whatsapp.com"> <i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-menu-prim">
+                <h2 class="fot-cont">Contacto</h2>
+                <ul class="logitos-form">
+                    <li><i class="fa fa-phone" aria-hidden="true"></i> <a href="https:whatsapp.com">(+51) 933285885</a>
+                    </li>
+                    <li><a href="https:gmail.com" target="_blank"> <i class="fa fa-envelope"
+                                aria-hidden="true"></i>genesis@gmail.com</a></li>
+                    <li><a href="consultas.html"><i class="fa fa-comment" aria-hidden="true"></i>Formulario de
+                            contacto</a>
+                    </li>
+                    <li><i class="fa fa-clock" aria-hidden="true"></i>Lunes a sabado de 10 am a 8:30pm. Domingos de 11 a
+                        7pm.</li>
+                </ul>
+            </div>
+            <div class="footer-menu-prim">
+                <h2 class="fot-cont">Páginas legales</h2>
+                <ul class="paginas-form">
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Condiciones de venta</a></li>
+                    <li><a href="#">Politica de privacidad</a></li>
+                    <li><a href="#">Politica de cookies</a></li>
+                </ul>
+            </div>
+            <div class="footer-menu-prim">
+                <h2 class="fot-cont">Atención al cliente</h2>
+                <ul class="paginas-form">
+                    <li> <a href="sobrenosotros.html">Quienes somos</a></li>
+                    <li> <a href="#">Pedidos especiales</a></li>
+                    <li> <a href="#">libros de reclamaciones</a></li>
+                    <li> <a href="#">whatsapp</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="derechos">
+            <p>
+                2025 © <strong>Librería Genesis.com</strong> Todos los Derechos Reservados | Grupo TunTunSahu
+            </p>
+        </div>
+
+
+    </footer>
+
+</body>
+
+
+</html>
